@@ -53,6 +53,7 @@ function Chess() {
         setValidMoves([]);
         setPieceSelectedPosition(null);
         setPieceSelected(null);
+        setPersonToPlay("W");
     }
 
     const otherPerson = () => {
